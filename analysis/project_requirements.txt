@@ -1,0 +1,276 @@
+APAI/ASAI/SDST/STAT3010 Image Processing and Computer Vision
+Department of Statistics and Actuarial Science
+The University of Hong Kong
+Group Project
+Presentation: during the last lecture on Apr 30, 2026
+Report deadline: 23:59, May 7, 2026
+
+We provide a list of topics for the group project. Each project is provided with at least
+one paper with publicly available code. The objective of this project is to study the
+provided topic, taking the suggested paper as a starting point.
+
+Team:
+Up to 3 members, including one leader. The leader needs to fill in the information of
+the selected topic and the members through the online sheet by 5pm, March 22, 2026.
+
+Reading, reproduction and exploration:
+1. Reading.
+a. Read the suggested paper.
+b. Read other relevant papers and/or materials – this is not compulsory, but
+it is a good idea to read as many papers as possible to have a
+comprehensive understanding on the topic.
+2. Reproduce the method (algorithm/model/framework) introduced in the paper.
+a. It is not required to reproduce all tables/figures in the paper, but some
+representative ones should be chosen – justifications should be given on
+why a full reproduction is not conducted, and why the chosen
+experiments are considered as representative.
+b. Make comparison with the results reported in the paper, and discuss the
+differences if there are any.
+3. Analyze the method.
+
+a. Conduct analysis on the experimental results during the production stage.
+For example, examine multiple cases (which are determined with care)
+and draw some conclusion on when the method works well and when it
+does not; provide visualization on the results; reveal some
+findings/observations that are reported in the paper.
+b. Experiment the method on new datasets/samples that you come up with.
+For example, for the topic of image colorization, you can colorize some
+of your own or your family’s old photos or other images that you feel
+interesting. Meanwhile, discuss and analyze the new results.
+c. Discuss if there is anything that can have been done better in the paper.
+d. Suggest potential improvement over the proposed method in the paper.
+(This should not come from existing papers)
+4. Improve the method.
+a. Implement the idea(s) for improvement suggested in 3.d above.
+b. Conduct experiments and analysis on the proposed method; compare
+with the original method.
+
+Assessment:
+Presentation (50%)
+1. Present the paper
+2. Present the reproduction results
+3. Present (new) findings, analysis, and criticism for the original method.
+4. Present proposed method for improvement, implementation, and new
+experimental results.
+Note: content (comprehensiveness, difficulty, etc) and presentation skills will
+be evaluated.
+Report (50%)
+1. Summarize the topic, the suggested paper and other relevant papers.
+2. Present the reproduction vs the original results reported in the paper.
+3. Experimental analysis on the reproduction of the original method.
+
+4. Demonstrate the proposed improvement.
+
+Note for the report:
+(1) Write using the provided Latex template from NeurIPS 2025. For
+collaboration on writing, Overleaf is a good choice.
+(2) Content to include: project title, your identities (name, UID, email), abstract,
+introduction, reproduction of the method, experimental exploration and analysis,
+the proposed improvement and experiments, conclusion, reference. The work
+split among the group members should be summarized (e.g., in a table) in an
+additional Appendix section.
+(3) Page limit: no more than 10 pages for the main content (no less than 4 pages),
+including figures and tables. No page limit to the references and appendix.
+Besides the work split, the appendix can also include some visualization
+examples or results, which may cost a lot of space, to supplement the main
+content.
+Source code:
+Source code is required as part of the submission.
+
+GPU access:
+For most of the project, the use of GPU could be very helpful for you. If you do
+not have GPU access, you can consider using Google Colab, which offers GPU
+access for free. However, if you would like to have more intensive use, you
+might consider subscribing to a pro version for a month or so.
+
+List of topics
+A reference paper and its corresponding source code are provided for each project. We
+have also estimated the GPU resources required for training and inference across three
+levels:
+•
+
+Level 1: Consumer-grade GPU; completion within one hour.
+
+•
+
+Level 2: Consumer-grade GPU; completion within one day.
+
+•
+
+Level 3: Professional-grade GPU; completion within one day.
+
+1. Open topic
+Propose a topic by yourselves and get the approval by 5pm, March 19, 2026
+(email to Weining Ren and cc Dr Kai Han and Xiao Lin).
+
+2. Prompt for Continual Learning [Level 3]
+a. Paper: Learning to Prompt for Continual Learning
+b. Code: https://github.com/google-research/l2p
+Description: make use of pretrained model and instruct the model with prompt to avoid
+catastrophic forgetting for supervised continual learning.
+
+3. NeRF and Gaussian splatting [Level 1-2]
+a. Paper:
+i. NeRF: Representing Scenes as Neural Radiance Fields for View
+Synthesis
+ii. 3D gaussian splatting for real-time radiance field rendering
+b. Code:
+i. https://github.com/bmild/nerf
+ii. https://github.com/graphdeco-inria/gaussian-splatting
+Description: learn to encode the scene from a few images, and render images from novel
+viewpoints of this scene and allow high-quality real-time (≥ 30 fps) novel-view
+synthesis at 1080p resolution.
+
+4. Category Discovery [level2-3]
+a. Paper:
+i.
+
+SPTNet
+
+ii.
+
+Hyperbolic Category Discovery
+
+iii.
+
+SEAL:
+
+Semantic-Aware
+
+Hierarchical
+
+Learning
+
+for
+
+Generalized Category Discovery
+Description: Given a partially labelled dataset, part of the samples are labelled and the
+rest are not, automatically label all the unlabelled data where the samples may come
+from labelled or novel categories.
+
+5. PEFT [level 2]
+a. Paper: LoRA: Low-Rank Adaptation of Large Language Models
+b. Code: https://github.com/microsoft/LoRA
+Description: freeze the pre-trained model weights and injects trainable rank
+decomposition matrices into each layer of the Transformer architecture, greatly
+reducing the number of trainable parameters for downstream tasks.
+
+6. Text to 3D synthesis [level 2]
+a. Paper:
+i. DreamFusion: Text-to-3D using 2D Diffusion
+ii. Consistent Flow Distillation for Text-to-3D Generation
+b. Code:
+i. https://github.com/ashawkey/stable-dreamfusion
+ii. https://github.com/runjie-yan/ConsistentFlowDistillation
+Description: use a pretrained 2D text-to-image diffusion model to perform text-to-3D
+synthesis.
+
+7. Image Inpainting [level 1-2]
+a. Paper: RealFill: Reference-Driven Generation for Authentic Image
+Completion
+b. Code: https://github.com/thuanz123/realfill
+
+Description: Given a few reference images (up to five) and one target image that
+captures roughly the same scene (but in a different arrangement or appearance), we aim
+to fill missing regions of the target image with high-quality image content that is faithful
+
+to the originally captured scene.
+
+8. Semantic Matching [level 3]
+a. Paper:
+i. SD4Match
+ii. DualRC
+iii. Semantic Correspondence: Unified Benchmarking and a Strong
+Baseline
+Description: Establish semantic correspondences across images of different instances
+from the same semantic category.
+
+9. Detailed Image/Video Caption [level 3]
+a. Paper:
+i. Describe Anything: Detailed Localized Image and Video
+Captioning
+ii. Panoptic Captioning: An Equivalence Bridge for Image and Text
+b. Code:
+i. https://github.com/NVlabs/describe-anything
+ii. https://github.com/Visual-AI/Pancap
+Description: Generate language description of image and video. You can explore the
+model's real-time performance and interpretability, or apply it to other creative domains.
+
+10. Learning in the Frequency Domain [level 2-3]
+a.
+
+Paper:
+i. Learning in the Frequency Domain
+ii. Global Filter Networks for Image Classification
+iii. Frequency-aware Feature Fusion for Dense Image Prediction
+
+b. Code:
+i. https://github.com/kaix-nv/DCTNet
+ii. https://github.com/raoyongming/GFNet
+
+iii. https://github.com/Linwei-Chen/FreqFusion
+
+Description: Learning image representation from frequency domain. You can explore
+the interpretability of frequency channels, investigate the trade-off between lowfrequency (structure) and high-frequency (texture) components, or apply it to other
+creative domains
+
+11. Drag-Based Image Editing [level 1-2]
+b. Paper:
+i.
+
+RegionDrag: Fast Region-Based Image Editing with Diffusion
+Models
+
+ii. Inpaint4Drag: Repurposing Inpainting Models for Drag-Based
+Image Editing via Bidirectional Warping
+Description: Achieve image editing via dragging operation, leveraging pretrained
+diffusion models.
+
+12. Concept Extraction [level 2]
+a. Paper:
+i. Concept Express: Harnessing Diffusion Models for Singleimage Unsupervised Concept Extraction
+ii. ICE: Intrinsic Concept Extraction from a Single Image via
+Diffusion Models
+
+b. Code:
+i. https://github.com/haoosz/ConceptExpress
+ii. https://github.com/Visual-AI/ICE
+Description: Use diffusion model to extract concepts from image in an unsupervised
+manner.
+
+13. Segment Anything Model [level 2-3]
+a. Paper:
+i. Segment Anything
+ii. SAM2: Segment Anything in Images and Videos
+iii. SAM3: Segment Anything with Concepts
+b. Code:
+i. https://github.com/facebookresearch/segment-anything
+ii. https://github.com/facebookresearch/sam2
+iii. https://github.com/facebookresearch/sam3
+Description: Segment any image with any prompt in one model. You can explore the
+capability and internal mechanism of these models and build your own creative
+applications with them.
+
+14. Understanding 3D Foundation Model [level 1-2]
+a. Paper:
+i. VGGT: Visual Geometry Grounded Transformer
+ii. On Geometric Understanding and Learned Data Priors in VGGT
+iii. Understanding Multi-View Transformer
+b. Code: https://github.com/facebookresearch/vggt
+Description: 3D reconstruction in one network forward pass. You can visualize the
+attention map and relate it with learned knowledge in class.
+
+15. Monocular Depth Estimation [level 2]
+a. Paper:
+i. MoGe
+ii. Marigold: Repurposing Diffusion-Based Image Generators for
+Monocular Depth Estimation
+Description: Estimate the depth of each pixel from monocular image input.
+
+16. Mobile Agent [level 1-3]
+
+a. Code: https://github.com/X-PLUG/MobileAgent
+Description: Design and implement a custom mobile agent. Your agent must
+demonstrate a clear application of core CV concepts explored in this course.
+
+
